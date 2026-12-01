@@ -1,0 +1,14 @@
+{
+  "0": {
+    "nome": "Alta demanda / recorrência",
+    "acao": "Atendimento dedicado e treinamento de manuseio/calibração dos dosadores."
+  },
+  "1": {
+    "nome": "Em risco / insatisfeito",
+    "acao": "Plano de ação imediato e contato proativo para mitigar o risco de perda."
+  },
+  "2": {
+    "nome": "Rotina / satisfeito",
+    "acao": "Operação padrão; pode ser atendido por qualquer técnico."
+  }
+}

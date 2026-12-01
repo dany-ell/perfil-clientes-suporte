@@ -1,0 +1,131 @@
+{
+  "registros_brutos": 8469,
+  "registros_validos": 1404,
+  "silhouette": {
+    "K=3": 0.2547,
+    "K=4": 0.2919
+  },
+  "clusters": {
+    "0": {
+      "nome": "Alta demanda / recorrência",
+      "acao": "Atendimento dedicado e treinamento de manuseio/calibração dos dosadores.",
+      "n": 47,
+      "centro": {
+        "customer_ticket_count": 2.15,
+        "resolution_time_hours": 6.36,
+        "priority_num": 2.66,
+        "customer_satisfaction_score": 2.85
+      }
+    },
+    "1": {
+      "nome": "Em risco / insatisfeito",
+      "acao": "Plano de ação imediato e contato proativo para mitigar o risco de perda.",
+      "n": 660,
+      "centro": {
+        "customer_ticket_count": 1.0,
+        "resolution_time_hours": 7.79,
+        "priority_num": 2.8,
+        "customer_satisfaction_score": 1.83
+      }
+    },
+    "2": {
+      "nome": "Rotina / satisfeito",
+      "acao": "Operação padrão; pode ser atendido por qualquer técnico.",
+      "n": 697,
+      "centro": {
+        "customer_ticket_count": 1.0,
+        "resolution_time_hours": 7.46,
+        "priority_num": 2.3,
+        "customer_satisfaction_score": 4.18
+      }
+    }
+  },
+  "classificacao": {
+    "Regressão Logística": {
+      "Rotina": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 135.0
+      },
+      "Alta prioridade": {
+        "precision": 0.5196,
+        "recall": 1.0,
+        "f1-score": 0.6838,
+        "support": 146.0
+      },
+      "accuracy": 0.5196,
+      "macro avg": {
+        "precision": 0.2598,
+        "recall": 0.5,
+        "f1-score": 0.3419,
+        "support": 281.0
+      },
+      "weighted avg": {
+        "precision": 0.27,
+        "recall": 0.5196,
+        "f1-score": 0.3553,
+        "support": 281.0
+      }
+    },
+    "Árvore (profundidade 3)": {
+      "Rotina": {
+        "precision": 0.4483,
+        "recall": 0.0963,
+        "f1-score": 0.1585,
+        "support": 135.0
+      },
+      "Alta prioridade": {
+        "precision": 0.5159,
+        "recall": 0.8904,
+        "f1-score": 0.6533,
+        "support": 146.0
+      },
+      "accuracy": 0.5089,
+      "macro avg": {
+        "precision": 0.4821,
+        "recall": 0.4934,
+        "f1-score": 0.4059,
+        "support": 281.0
+      },
+      "weighted avg": {
+        "precision": 0.4834,
+        "recall": 0.5089,
+        "f1-score": 0.4156,
+        "support": 281.0
+      }
+    },
+    "Árvore (profundidade 6)": {
+      "Rotina": {
+        "precision": 0.5,
+        "recall": 0.1185,
+        "f1-score": 0.1916,
+        "support": 135.0
+      },
+      "Alta prioridade": {
+        "precision": 0.5221,
+        "recall": 0.8904,
+        "f1-score": 0.6582,
+        "support": 146.0
+      },
+      "accuracy": 0.5196,
+      "macro avg": {
+        "precision": 0.511,
+        "recall": 0.5045,
+        "f1-score": 0.4249,
+        "support": 281.0
+      },
+      "weighted avg": {
+        "precision": 0.5115,
+        "recall": 0.5196,
+        "f1-score": 0.4341,
+        "support": 281.0
+      }
+    }
+  },
+  "regressao": {
+    "MAE": 4.82,
+    "RMSE": 5.78,
+    "media_real": 7.58
+  }
+}
