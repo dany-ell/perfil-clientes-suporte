@@ -1,7 +1,3 @@
-"""Treinamento e avaliação dos modelos (K-Means, classificação e regressão).
-Gera os arquivos em modelos/ usados pela aplicação (app.py).
-Execute: python treinamento.py
-"""
 import json
 from pathlib import Path
 
