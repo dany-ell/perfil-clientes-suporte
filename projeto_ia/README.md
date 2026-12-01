@@ -2,10 +2,9 @@
 
 Disciplina: Tópicos Avançados em Inteligência Artificial — Prof. Dr. Márcio Andrey Teixeira
 
-**Integrantes:** Danyell da Silva Hervano — (descrever contribuição; incluir demais integrantes, se houver)
+Integrante: Danyell da Silva Hervano 
 
-**Link da aplicação:** COLE_AQUI_O_LINK_DO_STREAMLIT
-
+**Link da aplicação: https://perfil-clientes-suporte-fuzpvci6tukfbxzmnrktxg.streamlit.app/
 ## O que faz
 Recebe o histórico de um cliente (chamados, tempo de resolução, prioridade, nota) e informa
 o perfil (K-Means, K=3) e a probabilidade de alta prioridade (Árvore de Decisão).
